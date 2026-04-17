@@ -1,6 +1,6 @@
-# 🧠 Bài toán tối ưu hóa quảng cáo trực tuyến Knapsack - Quy hoạch động
+#  Bài toán tối ưu hóa quảng cáo trực tuyến Knapsack - Quy hoạch động
 
-## 📌 Ý tưởng thuật toán
+##  Ý tưởng thuật toán
 
 Thuật toán sử dụng phương pháp **quy hoạch động (Dynamic Programming)** để giải bài toán dựa trên bài toán cơ sở
 Knapsack 0/1
@@ -18,7 +18,7 @@ Sau khi tính xong bảng `dp`, giá trị `dp[n][W]` là kết quả tối ưu.
 
 ---
 
-## ⏱️ Độ phức tạp
+##  Độ phức tạp
 
 - Thời gian: `O(n × W)`
 - Bộ nhớ: `O(n × W)`
@@ -28,8 +28,6 @@ Trong đó:
 - `W`: ngân sách
 
 ---
-
-## ⚖️ Ưu điểm và nhược điểm
 
 ### ✅ Ưu điểm
 
