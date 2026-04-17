@@ -1,3 +1,4 @@
+# Quy Hoạch động
 def knapsack(chi_phi, loi_nhuan, ngan_sach):
     n = len(chi_phi)
     dp = [[0]*(ngan_sach+1) for _ in range(n+1)]
@@ -12,24 +13,48 @@ def knapsack(chi_phi, loi_nhuan, ngan_sach):
             else:
                 dp[i][w] = dp[i-1][w]
 
-    return dp[n][ngan_sach]
+    return dp
 
 
-# ===== Đọc file input =====
-with open("input.txt", "r") as f:
-    n, ngan_sach = map(int, f.readline().split())
-    
-    chi_phi = []
-    loi_nhuan = []
-    
-    for _ in range(n):
-        c, l = map(int, f.readline().split())
-        chi_phi.append(c)
-        loi_nhuan.append(l)
+# Truy vết
+def truy_vet(dp, chi_phi, ngan_sach):
+    n = len(chi_phi)
+    w = ngan_sach
+    chon = []
 
-# ===== Xử lý =====
-ket_qua = knapsack(chi_phi, loi_nhuan, ngan_sach)
+    for i in range(n, 0, -1):
+        if dp[i][w] != dp[i-1][w]:
+            chon.append(i)
+            w -= chi_phi[i-1]
 
-# ===== Ghi file output =====
-with open("output.txt", "w") as f:
-    f.write(str(ket_qua))
+    chon.reverse()
+    return chon
+
+
+# Đọc FIle
+f = open("input.txt", "r")
+
+n, ngan_sach = map(int, f.readline().split())
+
+chi_phi = []
+loi_nhuan = []
+
+for i in range(n):
+    c, l = map(int, f.readline().split())
+    chi_phi.append(c)
+    loi_nhuan.append(l)
+
+f.close()
+
+
+dp = knapsack(chi_phi, loi_nhuan, ngan_sach)
+ket_qua = dp[n][ngan_sach]
+
+chon = truy_vet(dp, chi_phi, ngan_sach)
+
+
+# GHi FIle
+f = open("output.txt", "w")
+f.write("Loi nhuan toi da: " + str(ket_qua) + "\n")
+f.write("Chon quang cao: " + " ".join(map(str, chon)))
+f.close()

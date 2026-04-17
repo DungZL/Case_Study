@@ -1,1 +1,2 @@
-8
+Loi nhuan toi da: 12
+Chon quang cao: 2 4
