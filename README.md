@@ -29,13 +29,13 @@ Trong đó:
 
 ---
 
-### ✅ Ưu điểm
+### Ưu điểm
 
 - Tìm được lời giải tối ưu
 - Dễ hiểu, dễ cài đặt
 - Áp dụng được nhiều bài toán thực tế
 
-### ❌ Nhược điểm
+### Nhược điểm
 
 - Tốn bộ nhớ khi `W` lớn
 - Thời gian chạy tăng theo ngân sách
