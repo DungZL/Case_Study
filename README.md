@@ -1,8 +1,9 @@
-# 🧠 Bài toán Knapsack - Quy hoạch động
+# 🧠 Bài toán tối ưu hóa quảng cáo trực tuyến Knapsack - Quy hoạch động
 
 ## 📌 Ý tưởng thuật toán
 
-Thuật toán sử dụng phương pháp **quy hoạch động (Dynamic Programming)** để giải bài toán Knapsack 0/1. 
+Thuật toán sử dụng phương pháp **quy hoạch động (Dynamic Programming)** để giải bài toán dựa trên bài toán cơ sở
+Knapsack 0/1
 
 Ta xây dựng bảng hai chiều `dp`, trong đó:
 - `dp[i][w]` là lợi nhuận lớn nhất khi xét `i` quảng cáo đầu tiên với ngân sách `w`.
